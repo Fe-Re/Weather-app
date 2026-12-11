@@ -9,7 +9,7 @@ export default function App() {
   const [forWeather, setForWeather] = useState({});
 
   const curApi = {
-    key: "015fa90fdfe8cc0d4e3f9382b806cc7b",
+    key: import.meta.env.VITE_OPENWEATHER_API_KEY,
     base: "https://api.openweathermap.org/data/2.5/",
   };
 
